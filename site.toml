@@ -1,0 +1,43 @@
+[site]
+name = "leg10n-webcraft-planetarium"
+url = "https://leg10n-webcraft-planetarium-two.vercel.app"
+original_url = "https://leg10n-webcraft-planetarium-f00dp2blt-aai-webcraft.vercel.app/"
+description = "ORIGINAL SITE — this is an original product, not a replication of any existing site. It is part of the original-site pilot, for which the validator has no category value yet, so `category` below is set to \"replication\" purely to clear that check (per Web Craft track lead guidance). Meridian Planetarium — interactive browser planetarium with observer-local sky, observation planning, and true-scale eclipse visualization."
+
+# Declared as "replication" only to satisfy the validator, which rejects
+# "original" — this site is an original work built for the original-site pilot,
+# not a replica. See the ORIGINAL SITE note in `description` above; `original_url`
+# points at an earlier deployment of this same project, not at a source site.
+category = "replication"
+
+[site.tech]
+stack = ["Vite", "TypeScript", "Three.js", "Astronomy Engine", "Playwright"]
+hosting = "Vercel"
+hosting_access_granted = true
+
+[site.assets]
+images = [
+  "public/assets/earth/earth-atmosphere.jpg",
+  "public/assets/earth/earth-normal.jpg",
+  "public/assets/earth/moon-surface.jpg",
+]
+videos = []
+models_3d = []
+svgs = ["public/favicon.svg"]
+
+[site.prd]
+file = "PRD.md"
+setup = "npm install && npm run dev"
+backend = "Static frontend application; no backend is currently required."
+
+[[screenshots]]
+route = "/"
+file = "screenshots/product-home.png"
+device = "desktop"
+side = "product"
+
+[[screenshots]]
+route = "/"
+file = "screenshots/mobile.png"
+device = "mobile"
+side = "product"

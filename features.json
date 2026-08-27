@@ -1,0 +1,35 @@
+{
+  "site": "leg10n-webcraft-planetarium",
+  "rubrics": [
+    {
+      "id": 1,
+      "criterion": "A user can select any Earth location by globe or coordinates, set observer-local date and time, and see the Sun, Moon, planets, stars, constellations, and deep-sky objects rendered at calculated horizon positions.",
+      "type": "CUJ",
+      "priority": "must-have"
+    },
+    {
+      "id": 2,
+      "criterion": "The Earth, sky, and eclipse views provide coherent interactive 3D navigation, responsive framing, legible celestial objects, natural lighting, and polished desktop and mobile layouts.",
+      "type": "design",
+      "priority": "must-have"
+    },
+    {
+      "id": 3,
+      "criterion": "A user can search, select, inspect, and center celestial objects or constellations, navigate constellation members, and read accurate object details without unrelated overlays replacing the selection.",
+      "type": "CUJ",
+      "priority": "must-have"
+    },
+    {
+      "id": 4,
+      "criterion": "Time controls support exact observer-local input, now reset, scrubbing, playback speeds, dynamic daylight, lunar phases, Earth rotation, and clear current-versus-simulated ephemeris status.",
+      "type": "CUJ",
+      "priority": "must-have"
+    },
+    {
+      "id": 5,
+      "criterion": "The observation planner and eclipse timeline provide rise/transit/set times, viewing windows, past and upcoming eclipse events, event-specific Earth/Moon close-up defaults, a true-scale full-system option, and visible solar/lunar shadow geometry.",
+      "type": "CUJ",
+      "priority": "must-have"
+    }
+  ]
+}
